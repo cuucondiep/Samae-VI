@@ -1,0 +1,19 @@
+/* Samae 3.7.1 — Tiện ích (vi)
+   Nguồn: Mikasa-san/Samae @ 449cdc8e0e51f3b8bd73791c460da8262cea19c4
+   Bản dịch tiếng Việt độc lập, 30/12/2026. GNU GPL v3. Xem LICENSE. */
+
+"Clear All App Badges" = "Xóa tất cả huy hiệu ứng dụng";
+"Clears all Home Screen red notification badges." = "Xóa tất cả huy hiệu thông báo màu đỏ trên Màn hình chính.";
+"All badges cleared. Refresh SpringBoard to apply (or force-restart if they don't clear)." = "Đã xóa tất cả huy hiệu. Hãy làm mới SpringBoard để áp dụng. Nếu huy hiệu vẫn còn, hãy buộc khởi động lại thiết bị.";
+"Could not reach the helper service: " = "Không thể kết nối với dịch vụ hỗ trợ: ";
+"Could not obtain access: " = "Không thể truy cập: ";
+"Read/write failed: " = "Không thể đọc hoặc ghi: ";
+"applicationState.db not found." = "Không tìm thấy cơ sở dữ liệu huy hiệu ứng dụng.";
+"Refresh SpringBoard" = "Làm mới SpringBoard";
+"Reload the home screen to apply system changes" = "Tải lại Màn hình chính để áp dụng các thay đổi hệ thống";
+"Clear Badges & Respring" = "Xóa huy hiệu và khởi động lại SpringBoard";
+"Clears all Home Screen red badges and refreshes SpringBoard." = "Xóa tất cả huy hiệu đỏ trên Màn hình chính và làm mới SpringBoard.";
+"Clears all badges or a single app's badge, then refreshes SpringBoard." = "Xóa huy hiệu của một hoặc tất cả ứng dụng rồi làm mới SpringBoard.";
+"Leave empty to clear all apps." = "Để trống để xóa huy hiệu của tất cả ứng dụng.";
+"Clear badge for ${app} and respring" = "Xóa huy hiệu của ${app} và khởi động lại SpringBoard";
+"App" = "Ứng dụng";
